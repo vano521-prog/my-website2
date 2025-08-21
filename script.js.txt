@@ -1,0 +1,8 @@
+// Находим нашу кнопку по ID
+const button = document.getElementById('myButton');
+
+// Вешаем на нее обработчик события "клик"
+button.addEventListener('click', function() {
+    // Это действие произойдет после клика
+    alert('Ура! Вы нажали на кнопку! JavaScript работает!');
+});

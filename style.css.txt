@@ -1,0 +1,71 @@
+/* Общие стили для всего сайта */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Стили для шапки */
+.header {
+    background-color: #333;
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+.nav-link {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    color: #f8a55f; /* Цвет при наведении */
+}
+
+/* Стили для главного баннера */
+.hero {
+    text-align: center;
+    padding: 8rem 2rem;
+    background: linear-gradient(to right, #8e44ad, #3498db); /* Красивый градиент */
+    color: white;
+    margin-top: 60px; /* Чтобы шапка не перекрывала блок */
+}
+
+.hero-title {
+    font-size: 2.5rem;
+}
+
+.hero-button {
+    background-color: #f8a55f;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.hero-button:hover {
+    background-color: #e67e22; /* Цвет кнопки при наведении */
+}
+
+/* Стили для остальных блоков */
+.about, .contacts {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+/* Стили для подвала */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+}
